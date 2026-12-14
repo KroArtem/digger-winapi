@@ -10,7 +10,7 @@ class Bot: public Digger
 public:
 	Direction BotDirection;
 
-	Bot():Digger(-1,-1,NULL, true),moving(false),isLeft(false),isRight(false),isUp(false),isDown(false)
+	Bot():Digger()
 	{
 	}
 
